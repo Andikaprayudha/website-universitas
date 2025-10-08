@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITAS CENDIKA ABDITAMA </title>
+    <!-- Memuat Tailwind CSS CDN untuk styling modern dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat ikon Lucide React yang cocok untuk antarmuka web -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Menggunakan font Inter untuk tampilan yang bersih dan profesional */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        /* Style untuk tombol utama dengan efek hover */
+        .btn-primary {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(15, 245, 26, 0.5), 0 4px 6px -4px rgba(45, 231, 21, 0.3);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar Responsif -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo/Nama Perusahaan -->
+                <a href="#" class="text-2xl font-bold text-blue-700">CENDIKA ABDITAMA</a>
+
+
+                <!-- Navigasi Desktop -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#beranda" class="text-gray-600 hover:text-blue-700 font-medium transition duration-150">Beranda</a>
+                    <a href="#tentang" class="text-gray-600 hover:text-blue-700 font-medium transition duration-150">Tentang Kami</a>
+                    <a href="#layanan" class="text-gray-600 hover:text-blue-700 font-medium transition duration-150">Akademik</a>
+                    <a href="#kontak" class="text-gray-600 hover:text-blue-700 font-medium transition duration-150">Kontak</a>
+                </nav>
+
+                <!-- Tombol Navigasi Mobile -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <!-- Icon Menu -->
+                    <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    <!-- Icon Tutup (Akan disembunyikan secara default) -->
+                    <i data-lucide="x" id="close-icon" class="w-6 h-6 hidden"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi secara default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg pb-4">
+            <a href="#beranda" class="block px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-700 transition duration-150">Beranda</a>
+            <a href="#tentang" class="block px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-700 transition duration-150">Tentang Kami</a>
+            <a href="#layanan" class="block px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-700 transition duration-150">Akademik</a>
+            <a href="#kontak" class="block px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-700 transition duration-150">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bagian Beranda (Hero Section) -->
+        <section id="beranda" class="relative bg-blue-700 text-white pt-24 pb-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="space-y-6">
+                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight">
+                        Mewujudkan <span class="text-yellow-400"> Generasi </span>Yang Gemilang 
+                    </h1>
+                    <p class="text-xl sm:text-2xl font-light max-w-3xl mx-auto opacity-90">
+                        UNIVERSITAS CENDIKA ABDITAMA ADALAH KAMPUS ISLAM YANG BERKUALITAS DAN TERPERCAYA DI TANGERANG, BANTEN
+                     </p>
+                    <div class="pt-8">
+                        <a href="#kontak" class="btn-primary inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-semibold rounded-xl text-blue-700 bg-white hover:bg-gray-100 shadow-xl transition duration-300">
+                            Mulai Konsultasi
+                            <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tentang Kami -->
+        <section id="tentang" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-sm font-semibold uppercase tracking-wider text-blue-600">TENTANG KAMI</span>
+                    <h2 class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">VISI MISI KAMU </span>
+                    
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <p class="text-lg text-gray-600">
+                            Universitas Cendekia Abditama (UCA) adalah Perguruan Tinggi Swasta (PTS) yang berlokasi di Kabupaten Tangerang, Banten.Didirikan pada tahun 2020 sebagai hasil penggabungan (merger) dari Akademi Keperawatan Islamic Village Tangerang dan Sekolah Tinggi Teknik Multimedia Cendekia Abditama.
+
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-blue-500 mr-3 mt-1 flex-shrink-0"></i>
+                                <span class="font-medium">Visi </span> "Menjadi universitas terkemuka di tingkat nasional pada tahun 2030 dalam pengembangan ilmu pengetahuan dan teknologi berdasarkan nilai-nilai Islam."
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-blue-500 mr-3 mt-1 flex-shrink-0"></i>
+                                <span class="font-medium">Misi:</span> Riset: Melaksanakan penelitian di bidang IPTEK untuk kemajuan umat manusia.
+
+Pengabdian: Melakukan pengabdian kepada masyarakat yang bermanfaat, terutama bagi umat Islam.
+
+Kurikulum: Mengembangkan kurikulum berbasis kompetensi dan teknologi informasi.
+
+Tata Kelola: Menerapkan prinsip tata kelola perguruan tinggi yang baik (akuntabel, transparan, efektif, dan efisien).
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-blue-500 mr-3 mt-1 flex-shrink-0"></i>
+                                <span class="font-medium">Tujuan : Menghasilkan lulusan yang profesional, disiplin dan berakhlak mulia.
+                                                                    Menghasilkan publikasi karya ilmiah dan penelitian dibidang ilmu dan teknologi yang dapat dimanfaatkan oleh industri.
+                                                                    Mewujudkan kegiatan pengabdian masyarakat yang bermanfaat bagi masyarakat.
+                                                                    Menghasilkan lulusan yang siap kerja dan siap usaha.
+                                                                    Terciptanya sistem administrasi yang akuntable, transparan, Nirlaba, Penjaminan Mutu, Efektif dan Efisien.
+                            </li>
+                        </ul>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Layanan -->
+        <section id="layanan" class="py-20 sm:py-28 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-sm font-semibold uppercase tracking-wider text-blue-600">PROGRAM STUDI</span>
+                    <h2 class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">PROGRAM STUDI YANG KAMI TAWARKAN</h2>
+                    <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
+                       Lulusan kami dibekali untuk memberikan kontribusi signifikan di pemerintahan, sektor swasta, dan organisasi nirlaba, didukung oleh rangkaian mata kuliah yang komprehensif.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Kartu Layanan 1: Konsultasi -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-600">
+                        <i data-lucide="book-open-text" class="w-10 h-10 text-blue-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">DIPLOMA III </h3>
+                        <p class="text-gray-600">
+
+                            D3 Keperawatan adalah Program Studi pendidikan vokasi (keahlian praktis) di tingkat perguruan tinggi yang dirancang untuk melatih mahasiswa menjadi Perawat Ahli Madya.
+
+                            Secara singkat, D3 Keperawatan adalah jalur pendidikan formal selama 3 tahun (6 semester) yang berfokus kuat pada keterampilan praktik klinis, dan lulusannya akan mendapat gelar A.Md.Kep. (Ahli Madya Keperawatan).
+                    </div>
+
+                    <!-- Kartu Layanan 2: Riset -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-yellow-500">
+                        <i data-lucide="bar-chart-3" class="w-10 h-10 text-yellow-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">PROGRAM SARJANA S1<h3>
+                        <p class="text-gray-600">
+                            Pada dasarnya, Program Sarjana (S1) adalah jalur utama bagi mereka yang ingin mendalami suatu ilmu secara menyeluruh dan mempersiapkan diri untuk peran kepemimpinan, riset, atau melanjutkan ke jenjang pendidikan yang lebih tinggi.
+                    </div>
+
+                    <!-- Kartu Layanan 3: Pelatihan -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-green-600">
+                        <i data-lucide="users-round" class="w-10 h-10 text-green-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">PROGRAM PROFESI </h3>
+                        <p class="text-gray-600">
+                        Program Profesi berfungsi sebagai jembatan antara pengetahuan teoritis yang diperoleh di S1 dengan kebutuhan praktik nyata di lapangan, terutama pada profesi yang berhubungan langsung dengan keselamatan dan kesejahteraan publik.                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call to Action Pendaftaran UCA</title>
+    <!-- Memuat Tailwind CSS melalui CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Menggunakan font Inter */
+        html { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Bagian Call to Action (CTA) Utama, mengisi seluruh lebar dan memiliki latar belakang biru cerah -->
+    <section class="py-20 bg-blue-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            
+            <!-- Judul CTA -->
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
+                Siap Mengubah Masa Depan Anak?
+            </h2>
+            
+            <!-- Deskripsi CTA -->
+            <p class="text-xl opacity-90 mb-10">
+                Jangan ragu untuk menghubungi kami dan memulai perjalanan pendidikan yang luar biasa bersama Universitas Cendika Abditama.
+            </p>
+            
+            <!-- Tombol AYO DAFTAR SEKARANG -->
+            <!-- Link sudah diatur ke https://pendaftaran.uca.ac.id/app/daftar -->
+            <a href="https://pendaftaran.uca.ac.id/app/daftar" 
+               target="_blank"
+               class="inline-flex items-center justify-center 
+                      px-10 py-4 border border-transparent text-lg font-semibold 
+                      rounded-xl text-blue-600 bg-white hover:bg-gray-100 
+                      shadow-2xl transition duration-300 
+                      transform hover:scale-[1.05] 
+                      focus:outline-none focus:ring-4 focus:ring-white focus:ring-opacity-50">
+                AYO DAFTAR SEKARANG
+            </a>
+            
+        </div>
+    </section>
+
+</body>
+        </section>
+
+
+        <!-- Bagian Kontak -->
+        <section id="kontak" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-sm font-semibold uppercase tracking-wider text-blue-600">HUBUNGI KAMI</span>
+                    <h2 class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">Mari Bergabung dengan kami
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Formulir Kontak -->
+                    <div class="p-8 bg-gray-50 rounded-xl shadow-lg">
+                        <form action="#" method="POST" class="space-y-6">
+                            <div>
+                                <label for="nama" class="block text-sm font-medium text-gray-700">Nama Lengkap</label>
+                                <input type="text" id="nama" name="nama" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Perusahaan</label>
+                                <input type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label for="pesan" class="block text-sm font-medium text-gray-700">Pesan Anda</label>
+                                <textarea id="pesan" name="pesan" rows="4" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-full inline-flex justify-center py-3 px-6 border border-transparent text-lg font-semibold rounded-xl text-white bg-blue-700 hover:bg-blue-800 transition duration-300">
+                                Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Detail Kontak -->
+                    <div class="space-y-8 p-8 md:p-0">
+                        <div class="flex items-start space-x-4">
+                            <i data-lucide="map-pin" class="w-8 h-8 text-blue-600 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-900">Alamat Kantor Pusat</h3>
+                                <p class="text-gray-600">
+                                    QJC8+MJH Universitas Cendekia Abditama, Jl. Islamic Raya, Klp. Dua, Kecamatan Kelapa Dua, Kabupaten Tangerang, Banten 15811, Indonesia
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <i data-lucide="mail" class="w-8 h-8 text-blue-600 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-900">Email</h3>
+                                <p class="text-gray-600">
+                                    Infocendika@cendikabditama.uca.ac
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <i data-lucide="phone" class="w-8 h-8 text-blue-600 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-900">Telepon</h3>
+                                <p class="text-gray-600">
+                                    +62 1154 33221
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-150">Privasi</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-150">Syarat Penggunaan</a>
+            </div>
+            <p class="text-gray-400 text-sm">
+                &copy; 2025 Andika Prayudha
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk fungsionalitas menu mobile -->
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Ambil elemen DOM
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        // Fungsi untuk toggle menu mobile
+        function toggleMobileMenu() {
+            // Mengganti tampilan menu (sembunyi/tampil)
+            mobileMenu.classList.toggle('hidden');
+            
+            // Mengganti ikon tombol (menu <-> x)
+            menuIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        }
+
+        // Event listener untuk tombol menu
+        mobileMenuButton.addEventListener('click', toggleMobileMenu);
+
+        // Tutup menu saat link navigasi di klik (khusus mobile)
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Event listener untuk memuat ikon setelah halaman dimuat sepenuhnya
+        window.onload = function() {
+            lucide.createIcons();
+        }
+    </script>
+</body>
+</html>
